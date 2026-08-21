@@ -1,0 +1,22 @@
+{
+  "pipeline_run": "2026-08-21T23:17:20.876867",
+  "model_name": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+  "dry_run": true,
+  "data_config": {
+    "train_size": 100,
+    "val_size": 20,
+    "test_size": 20
+  },
+  "train_config": {
+    "num_epochs": 1,
+    "batch_size": 4,
+    "learning_rate": 0.0002,
+    "lora_r": 8
+  },
+  "results": {
+    "mlflow_run_id": "9120184e82534c16a408ee5c8c81279e",
+    "model_path": "outputs/checkpoints\\final_model",
+    "train_loss": 3.0205800192696706,
+    "eval_loss": 2.8545830249786377
+  }
+}

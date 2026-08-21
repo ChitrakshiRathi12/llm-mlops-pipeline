@@ -1,0 +1,26 @@
+{
+  "model_name": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+  "output_dir": "outputs/checkpoints",
+  "lora_r": 8,
+  "lora_alpha": 16,
+  "lora_dropout": 0.05,
+  "lora_target_modules": [
+    "q_proj",
+    "v_proj"
+  ],
+  "num_epochs": 1,
+  "batch_size": 4,
+  "grad_accumulation": 4,
+  "learning_rate": 0.0002,
+  "warmup_ratio": 0.03,
+  "weight_decay": 0.01,
+  "max_grad_norm": 0.3,
+  "lr_scheduler": "cosine",
+  "eval_steps": 50,
+  "save_steps": 50,
+  "logging_steps": 10,
+  "load_best_at_end": true,
+  "metric_for_best": "eval_loss",
+  "mlflow_experiment": "llama-toxic-classification",
+  "run_name": "lora-r8-ep3-230442"
+}
